@@ -1,0 +1,20 @@
+{
+  "name": "Bilge — BİLSEM 3. Sınıf Sınav Hazırlık",
+  "short_name": "Bilge BİLSEM",
+  "description": "Ücretsiz, reklamsız, çevrimdışı BİLSEM 3. sınıf genel zihinsel yetenek tablet ve Android hazırlık uygulaması.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

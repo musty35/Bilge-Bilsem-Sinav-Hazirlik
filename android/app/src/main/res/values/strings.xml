@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bilge BİLSEM</string>
+    <string name="title_activity_main">Bilge BİLSEM</string>
+    <string name="package_name">tr.bilge.bilsem</string>
+    <string name="custom_url_scheme">tr.bilge.bilsem</string>
+</resources>
