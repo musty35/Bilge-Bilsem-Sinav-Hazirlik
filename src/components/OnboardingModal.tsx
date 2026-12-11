@@ -107,6 +107,10 @@ export const OnboardingModal: React.FC<Props> = ({ isFirstSetup, onCreate, onCan
             Bilge {displayName} Olarak Başla →
           </button>
         </div>
+
+        <p className="text-[11px] leading-relaxed text-slate-400 text-center pt-1">
+          Bağımsız ve ücretsiz açık kaynak (GNU GPLv3) eğitim çalışmasıdır. T.C. Millî Eğitim Bakanlığı (MEB) veya BİLSEM ile doğrudan ya da dolaylı resmî bir bağı bulunmamaktadır.
+        </p>
       </form>
     </div>
   );

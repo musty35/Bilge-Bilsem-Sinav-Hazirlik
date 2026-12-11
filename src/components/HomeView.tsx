@@ -398,6 +398,14 @@ export const HomeView: React.FC<Props> = ({
         )}
       </main>
 
+      <footer className="max-w-6xl mx-auto px-4 pt-8 pb-2">
+        <p className="text-[11px] leading-relaxed text-slate-400 text-center border-t border-slate-200 pt-4">
+          Yasal Bilgilendirme: Bu uygulama tamamen bağımsız, ücretsiz ve açık kaynak (GNU GPLv3) bir eğitim çalışmasıdır.
+          T.C. Millî Eğitim Bakanlığı (MEB) veya Bilim ve Sanat Merkezleri (BİLSEM) ile doğrudan ya da dolaylı herhangi bir
+          resmî bağı bulunmamaktadır. İçerikler resmî sınav sorusu olmayıp tamamen özgün olarak üretilen zihinsel beceri alıştırmalarıdır.
+        </p>
+      </footer>
+
       {/* Kısa "Nasıl Çözülür?" Rehber Modalı */}
       {guideCat && (
         <div className="fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4" onClick={() => setGuideCat(null)}>

@@ -144,3 +144,11 @@ Bu proje **GNU General Public License v3.0 (GPLv3)** ile lisanslanmıştır. Det
 - **Zero-Distraction Quiz & Exam Mode** paired with dual entry templates (Focused Elo-Adaptive Study + Daily Mission & Parent Reward Coupons).
 - **PIN-Protected Parent Analytics** featuring per-category average response time, impulsive-error (`<8s`) and struggle (`>35s`) detection, a visual mistake notebook, A4 printable worksheets, and JSON backup/restore.
 - Feedback, bug reports, and feature requests are welcome on the [Issues board](https://github.com/musty35/Bilge-Bilsem-Sinav-Hazirlik/issues).
+
+---
+
+## ⚖️ Yasal Bilgilendirme (Feragatname)
+
+Bu proje tamamen bağımsız, kâr amacı gütmeyen, ücretsiz ve açık kaynaklı (GNU GPLv3) bir eğitim çalışmasıdır. **T.C. Millî Eğitim Bakanlığı (MEB)** veya **Bilim ve Sanat Merkezleri (BİLSEM)** ile doğrudan ya da dolaylı herhangi bir resmî bağı, ortaklığı veya onayı bulunmamaktadır. Uygulamada yer alan tüm sorular resmî sınav sorusu değildir; çocukların görsel, uzamsal ve mantıksal akıl yürütme becerilerini desteklemek amacıyla algoritmik olarak sıfırdan üretilen özgün alıştırmalardır.
+
+*Disclaimer: This project is an independent, non-commercial, free and open-source educational initiative with no direct or indirect affiliation with the Turkish Ministry of National Education (MEB) or BİLSEM.*
